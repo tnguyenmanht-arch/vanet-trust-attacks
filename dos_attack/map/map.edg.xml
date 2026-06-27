@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+    map.edg.xml
+    Định nghĩa đoạn đường (edge) nối node n0 -> n1, dài 1000m, 2 lane
+    (1 lane cho xe A, 1 lane cho xe B để không va chạm vật lý trong SUMO).
+-->
+<edges>
+    <edge id="E0" from="n0" to="n1" numLanes="2" speed="20.0" priority="1"/>
+</edges>

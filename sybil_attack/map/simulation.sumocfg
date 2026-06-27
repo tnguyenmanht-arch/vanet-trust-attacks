@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+    simulation.sumocfg
+    File cấu hình SUMO cho kịch bản Sybil attack.
+    step-length = 1s để khớp với mốc thời gian kịch bản (t=10s, t=15s, ...).
+-->
+<configuration>
+    <input>
+        <net-file value="map.net.xml"/>
+        <route-files value="vehicles.rou.xml"/>
+    </input>
+
+    <time>
+        <begin value="0"/>
+        <end value="40"/>
+        <step-length value="1"/>
+    </time>
+
+    <processing>
+        <ignore-route-errors value="true"/>
+    </processing>
+
+    <report>
+        <no-step-log value="true"/>
+        <duration-log.disable value="true"/>
+    </report>
+</configuration>

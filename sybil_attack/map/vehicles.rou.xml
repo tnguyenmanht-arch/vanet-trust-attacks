@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+    vehicles.rou.xml
+    Định nghĩa loại xe và lộ trình cho:
+      - Xe A: xe bình thường, nhận message V2V và chạy trust engine để đánh giá.
+      - Xe B: xe tấn công (thật), sau này sẽ "phân thân" thành 4 ID giả B1-B4
+              (được simulation.py spawn động bằng TraCI, không khai báo ở đây).
+-->
+<routes>
+    <!-- Xe bình thường -->
+    <vType id="normal" accel="2.6" decel="4.5" sigma="0.5" length="5" minGap="2.5" maxSpeed="15" color="0,0,1"/>
+
+    <!-- Xe tấn công (vật lý thật, đứng sau các ID giả) -->
+    <vType id="attacker" accel="2.6" decel="4.5" sigma="0.5" length="5" minGap="2.5" maxSpeed="15" color="1,0.5,0"/>
+
+    <!-- Loại xe dùng cho các ID giả (sybil ghost), màu sẽ được simulation.py
+         cập nhật động theo trust score -->
+    <vType id="sybil" accel="2.6" decel="4.5" sigma="0" length="3" minGap="1" maxSpeed="15" color="0,1,0"/>
+
+    <route id="route0" edges="E0"/>
+
+    <!-- Xe A chạy ở lane 0, xuất phát từ đầu đường -->
+    <vehicle id="A" type="normal" route="route0" depart="0" departPos="0" departLane="0" departSpeed="8"/>
+
+    <!-- Xe B (kẻ tấn công thật) chạy ở lane 1, xuất phát phía trước A một đoạn -->
+    <vehicle id="B" type="attacker" route="route0" depart="0" departPos="60" departLane="1" departSpeed="8"/>
+</routes>

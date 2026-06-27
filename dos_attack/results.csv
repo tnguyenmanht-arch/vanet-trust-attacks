@@ -1,0 +1,36 @@
+time,rate,trust,score_message,freshness,plausibility,rate_score,consistency,is_suspicious,is_blocked,status
+1.0,1,1.0,1.0,1.0,1.0,1.0,1.0,False,False,XANH (binh thuong)
+2.0,1,1.0,1.0,1.0,1.0,1.0,1.0,False,False,XANH (binh thuong)
+3.0,1,1.0,1.0,1.0,1.0,1.0,1.0,False,False,XANH (binh thuong)
+4.0,1,1.0,1.0,1.0,1.0,1.0,1.0,False,False,XANH (binh thuong)
+5.0,1,1.0,1.0,1.0,1.0,1.0,1.0,False,False,XANH (binh thuong)
+6.0,1,1.0,1.0,1.0,1.0,1.0,1.0,False,False,XANH (binh thuong)
+7.0,1,1.0,1.0,1.0,1.0,1.0,1.0,False,False,XANH (binh thuong)
+8.0,1,1.0,1.0,1.0,1.0,1.0,1.0,False,False,XANH (binh thuong)
+9.0,1,1.0,1.0,1.0,1.0,1.0,1.0,False,False,XANH (binh thuong)
+10.0,20,0.817,0.39,0.05,1.0,0.25,1.0,False,False,XANH (binh thuong)
+11.0,20,0.6889,0.39,0.05,1.0,0.25,1.0,False,False,XANH (binh thuong)
+12.0,20,0.5992,0.39,0.05,1.0,0.25,1.0,True,False,VANG (nghi van DoS)
+13.0,20,0.5365,0.39,0.05,1.0,0.25,1.0,True,False,VANG (nghi van DoS)
+14.0,20,0.4925,0.39,0.05,1.0,0.25,1.0,True,False,VANG (nghi van DoS)
+15.0,20,0.4618,0.39,0.05,1.0,0.25,1.0,True,False,VANG (nghi van DoS)
+16.0,20,0.4402,0.39,0.05,1.0,0.25,1.0,True,False,VANG (nghi van DoS)
+17.0,20,0.4252,0.39,0.05,1.0,0.25,1.0,True,False,VANG (nghi van DoS)
+18.0,20,0.4146,0.39,0.05,1.0,0.25,1.0,True,False,VANG (nghi van DoS)
+19.0,20,0.4072,0.39,0.05,1.0,0.25,1.0,True,False,VANG (nghi van DoS)
+20.0,50,0.3679,0.276,0.02,1.0,0.1,1.0,True,False,VANG (nghi van DoS)
+21.0,50,0.3403,0.276,0.02,1.0,0.1,1.0,True,False,VANG (nghi van DoS)
+22.0,50,0.321,0.276,0.02,1.0,0.1,1.0,True,False,VANG (nghi van DoS)
+23.0,50,0.3075,0.276,0.02,1.0,0.1,1.0,True,False,VANG (nghi van DoS)
+24.0,50,0.2981,0.276,0.02,1.0,0.1,1.0,True,True,BI CHAN
+25.0,50,0.2981,,,,,,True,True,BLOCKED
+26.0,50,0.2981,,,,,,True,True,BLOCKED
+27.0,50,0.2981,,,,,,True,True,BLOCKED
+28.0,50,0.2981,,,,,,True,True,BLOCKED
+29.0,50,0.2981,,,,,,True,True,BLOCKED
+30.0,50,0.2981,,,,,,True,True,BLOCKED
+31.0,50,0.2981,,,,,,True,True,BLOCKED
+32.0,50,0.2981,,,,,,True,True,BLOCKED
+33.0,50,0.2981,,,,,,True,True,BLOCKED
+34.0,50,0.2981,,,,,,True,True,BLOCKED
+35.0,50,0.2981,,,,,,True,True,BLOCKED

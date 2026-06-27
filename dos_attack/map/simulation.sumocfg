@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+    simulation.sumocfg
+    File cấu hình SUMO cho kịch bản tấn công DoS (beacon flooding).
+    step-length = 1s: mỗi bước mô phỏng tương ứng 1 giây thực, trong đó
+    trust engine đánh giá TỔNG HỢP số message nhận được trong giây đó
+    (1, 20 hoặc 50 message/giây tùy giai đoạn) - xem simulation.py.
+-->
+<configuration>
+    <input>
+        <net-file value="map.net.xml"/>
+        <route-files value="vehicles.rou.xml"/>
+    </input>
+
+    <time>
+        <begin value="0"/>
+        <end value="35"/>
+        <step-length value="1"/>
+    </time>
+
+    <processing>
+        <ignore-route-errors value="true"/>
+    </processing>
+
+    <report>
+        <no-step-log value="true"/>
+        <duration-log.disable value="true"/>
+    </report>
+</configuration>

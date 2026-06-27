@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+    map.nod.xml
+    Định nghĩa các node (giao lộ) cho một đoạn đường thẳng dài 1km.
+    Chỉ cần 2 node ở 2 đầu đường vì đây là đường thẳng, không có giao lộ giữa.
+-->
+<nodes>
+    <node id="n0" x="0.0" y="0.0" type="priority"/>
+    <node id="n1" x="1000.0" y="0.0" type="priority"/>
+</nodes>

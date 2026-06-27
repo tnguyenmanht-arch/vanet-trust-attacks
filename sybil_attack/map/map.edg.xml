@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+    map.edg.xml
+    Định nghĩa đoạn đường (edge) nối node n0 -> n1, dài 1000m, 2 lane.
+    2 lane giúp xe A và xe B (cùng các ID giả B1-B4) có thể chạy song song
+    để minh họa kịch bản Sybil attack trên SUMO-GUI.
+-->
+<edges>
+    <edge id="E0" from="n0" to="n1" numLanes="2" speed="20.0" priority="1"/>
+</edges>
